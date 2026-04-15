@@ -1,0 +1,26 @@
+.wishlist {
+  padding-top: var(--space-2xl);
+  padding-bottom: var(--space-3xl);
+}
+
+.wishlist__header {
+  margin-bottom: var(--space-lg);
+}
+
+.wishlist__title {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-black);
+  color: var(--color-text);
+}
+
+.wishlist__subtitle {
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
+  margin-top: var(--space-xs);
+}
+
+.wishlist__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--space-md);
+}

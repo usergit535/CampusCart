@@ -1,0 +1,23 @@
+.footer {
+  border-top: 1px solid var(--color-border);
+  background: var(--color-white);
+  padding: var(--space-lg) var(--space-md);
+  margin-top: auto;
+}
+
+.footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer__text {
+  color: var(--color-muted);
+  font-size: var(--font-size-sm);
+  text-align: center;
+}
+
+.footer__brand {
+  color: var(--color-primary);
+  font-weight: var(--font-bold);
+}
